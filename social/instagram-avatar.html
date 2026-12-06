@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Instagram profile photo</title>
+<link rel="stylesheet" href="/styles.css">
+<style>
+  /* A 1080 × 1080 square of the mat: 6 × 6 cells of 180px, the ✱ alone in a
+     4 × 4 panel in the middle, so it survives Instagram's circular crop and
+     reads at thumbnail size. */
+  html { width: 1080px; height: 1080px; overflow: hidden; container-type: normal; }
+  :root { --cell: 180px; --x0: 0px; }
+  body {
+    width: 1080px; height: 1080px; min-height: 0; padding: 0; overflow: hidden;
+    background-image:
+      linear-gradient(to right, var(--line) 2px, transparent 2px),
+      linear-gradient(to bottom, var(--line) 2px, transparent 2px);
+    background-size: 180px 180px;
+    background-position: 0 0;
+  }
+  .light, .sun { --scene: 1080px; }
+  .light::before, .sun::before, .plant, .plant i { animation-play-state: paused; }
+  .mark {
+    position: absolute;
+    left: 182px; top: 182px;
+    width: 718px; height: 718px;
+    margin: 0; padding: 0;
+    display: grid; place-items: center;
+    background: var(--mat);
+  }
+  .mark svg { width: auto; height: 64%; aspect-ratio: 482 / 502; fill: var(--chalk); position: relative; z-index: 3; }
+</style>
+</head>
+<body>
+<div class="light" aria-hidden="true"><div class="patch"></div><div class="plant"><i></i><i></i><i></i><i></i></div></div>
+<div class="sun" aria-hidden="true"><div class="patch"></div><div class="plant"><i></i><i></i><i></i><i></i></div></div>
+<div class="mark"><svg viewBox="0 0 482 502"><path d="M192.482 0H289.518L278.383 250.545H203.617L192.482 0ZM192.482 501.089L203.617 250.545H278.383L289.518 501.089H192.482ZM0 162.257L49.3135 87.4918L259.294 221.116L221.911 279.178L0 162.257ZM482 162.257L260.089 279.178L222.706 221.116L432.686 87.4918L482 162.257ZM482 338.036L432.686 412.802L222.706 279.178L260.089 221.116L482 338.036ZM0 339.627L221.911 222.706L259.294 280.769L49.3135 414.393L0 339.627Z"/></svg></div>
+</body>
+</html>

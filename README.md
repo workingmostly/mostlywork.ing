@@ -12,6 +12,7 @@ A static site with no build step, served by Vercel from the repository root.
 - `mat.svg` and the `light/` images are inlined at the end of `styles.css`, so the lit mat is painted complete in the very first frame. After changing one, inline it there again
 - `og.png`: the link preview image (1200×630), a render of the homepage's headline
 - `apple-touch-icon.png`, `favicon.*`: icons
+- `social/instagram-avatar.png`: the Instagram profile photo (1080×1080), the ✱ in a panel on the lit mat, sized to survive the circular crop. Rendered from `social/instagram-avatar.html` (serve the repository root and screenshot that page at 1080×1080)
 
 To preview locally, run a static server from the repository root, for example:
 
