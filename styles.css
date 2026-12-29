@@ -403,7 +403,7 @@ main,
 
 .contact {
   grid-column: 2 / span 8;
-  grid-row: 24 / span 7;
+  grid-row: 28 / span 5;
   justify-content: flex-start;
   /* The first line sits in the middle of the first cell, level with the
      lede beside it on wider screens. */
@@ -414,10 +414,6 @@ main,
 .contact dl,
 .contact dd {
   margin: 0;
-}
-
-.contact dd + dt {
-  margin-top: 1.3em;
 }
 
 .contact a {
@@ -436,7 +432,7 @@ main,
 
 .projects {
   grid-column: 2 / span 8;
-  grid-row: 10 / span 13;
+  grid-row: 10 / span 17;
   display: grid;
   grid-template-columns: subgrid;
   grid-template-rows: subgrid;
@@ -602,12 +598,12 @@ main,
 
   .contact {
     grid-column: 7 / span 5;
-    grid-row: 3 / span 4;
+    grid-row: 3 / span 3;
   }
 
   .projects {
     grid-column: 2 / span 10;
-    grid-row: 8 / span 7;
+    grid-row: 8 / span 9;
     --row-span: 2;
   }
 
@@ -675,12 +671,12 @@ main,
 
   .contact {
     grid-column: 12 / span 4;
-    grid-row: 4 / span 4;
+    grid-row: 4 / span 3;
   }
 
   .projects {
     grid-column: 2 / span 14;
-    grid-row: 9 / span 4;
+    grid-row: 9 / span 5;
     --row-span: 1;
   }
 
