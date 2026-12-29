@@ -416,7 +416,7 @@ main,
   margin: 0;
 }
 
-.contact dd + dt {
+.contact dd + dd {
   margin-top: 1.3em;
 }
 
