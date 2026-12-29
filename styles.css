@@ -416,6 +416,10 @@ main,
   margin: 0;
 }
 
+.contact dd + dt {
+  margin-top: 1.3em;
+}
+
 .contact a {
   text-decoration: none;
 }
@@ -425,6 +429,13 @@ main,
   text-decoration: underline;
   text-decoration-thickness: 1px;
   text-underline-offset: 0.15em;
+}
+
+/* Where the cells are smallest, the panel needs one more row for its text. */
+@media (max-width: 379px) {
+  .contact {
+    grid-row-end: span 6;
+  }
 }
 
 /* Products: a tab with the title, then a panel per product. Their rows and
@@ -599,6 +610,12 @@ main,
   .contact {
     grid-column: 7 / span 5;
     grid-row: 3 / span 3;
+  }
+
+  @media (max-width: 767px) {
+    .contact {
+      grid-row-end: span 4;
+    }
   }
 
   .projects {
