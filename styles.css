@@ -403,7 +403,7 @@ main,
 
 .contact {
   grid-column: 2 / span 8;
-  grid-row: 24 / span 7;
+  grid-row: 28 / span 7;
   justify-content: flex-start;
   /* The first line sits in the middle of the first cell, level with the
      lede beside it on wider screens. */
@@ -436,7 +436,7 @@ main,
 
 .projects {
   grid-column: 2 / span 8;
-  grid-row: 10 / span 13;
+  grid-row: 10 / span 17;
   display: grid;
   grid-template-columns: subgrid;
   grid-template-rows: subgrid;
@@ -549,6 +549,27 @@ main,
   transform: translate(3px, -3px);
 }
 
+/* The narrowest desktops: a touch smaller, so the longest description keeps
+   clear of its address. */
+@media (min-width: 1100px) and (max-width: 1199px) {
+  .project-desc {
+    font-size: 17px;
+  }
+}
+
+/* Very small phones: long descriptions take three lines, so each product
+   gets an extra cell, and the contact panel moves down to match. */
+@media (max-width: 379px) {
+  .projects {
+    grid-row: 10 / span 21;
+    --row-span: 5;
+  }
+
+  .contact {
+    grid-row: 32 / span 7;
+  }
+}
+
 /* Colophon */
 
 .colophon {
@@ -607,7 +628,7 @@ main,
 
   .projects {
     grid-column: 2 / span 10;
-    grid-row: 8 / span 7;
+    grid-row: 8 / span 9;
     --row-span: 2;
   }
 
@@ -680,16 +701,22 @@ main,
 
   .projects {
     grid-column: 2 / span 14;
-    grid-row: 9 / span 4;
+    grid-row: 9 / span 5;
     --row-span: 1;
   }
 
   /* One line per product, each part starting on a cell:
-     number 1 cell, name 5, description 4, address 4. */
+     number 1 cell, name 4, description 6, address 3. */
   .project {
-    grid-template-columns: 1fr 5fr 4fr 4fr;
+    grid-template-columns: 1fr 4fr minmax(0, 6fr) 3fr;
     grid-template-areas: "num name desc url";
     --name-size: min(76px, calc(var(--cell) * 0.72));
+  }
+
+  /* Always one line, so every row shares a baseline. A long one can run
+     into the empty space before the address. */
+  .project-desc {
+    white-space: nowrap;
   }
 
   .project-num,
